@@ -1,3 +1,4 @@
+files.pythonhosted.org
 wowsims.com
 mofa.go.jp
 wow-professions.com
