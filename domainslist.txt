@@ -1,3 +1,4 @@
+cdn.oxm.gg
 docs.pact.io
 files.pythonhosted.org
 wowsims.com
