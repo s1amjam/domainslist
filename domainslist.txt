@@ -1,3 +1,4 @@
+docs.pact.io
 files.pythonhosted.org
 wowsims.com
 mofa.go.jp
