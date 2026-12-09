@@ -1,3 +1,4 @@
+store.eveonline.com
 api.githubcopilot.com
 api.individual.githubcopilot.com
 github.com
